@@ -1,0 +1,16 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+fastapi_env/
+
+# Local environment secrets
+.env
+FASTAPI_auth_jwt_service/.env
+
+# Local SQLite database
+FASTAPI_auth_jwt_service/database/database.db
+
+# macOS
+.DS_Store
